@@ -15,20 +15,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=biva8710&theme=flat&no-frame=true&column=7&margin-w=15&margin-h=15" />
-</p>
+[![Trophy](https://github-profile-trophy.vercel.app/?username=biva8710&theme=flat&no-frame=true&column=7&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
 
 ---
 
-<div align="center">
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=biva8710&show_icons=true&theme=tokyonight)
 
-<img src="https://github-readme-stats.vercel.app/api?username=biva8710&show_icons=true&theme=tokyonight&count_private=true" alt="biva8710's GitHub stats" />
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=biva8710&theme=tokyonight)
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=biva8710&theme=tokyonight" alt="biva8710's GitHub streak" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=biva8710&layout=compact&theme=tokyonight&langs_count=8" alt="Top Langs" />
-
-</div>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=biva8710&layout=compact&theme=tokyonight&langs_count=8)
